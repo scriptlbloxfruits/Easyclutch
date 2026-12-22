@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "lavatrap",
+  "version": "1.0.0",
+  "name": "Lava Trap",
+  "environment": "client",
+  "entrypoints": { "client": ["com.lavatrap.LavaTrapClient"] },
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "~1.21.11", "java": ">=21", "fabric-api": "*" }
+}
